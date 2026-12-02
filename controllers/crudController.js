@@ -10,7 +10,7 @@ const {
     Equipment,
     Maintenance,
     Activity
-} = require("../Model");
+} = require("../models");
 
 const models = {
     crops: Crop,

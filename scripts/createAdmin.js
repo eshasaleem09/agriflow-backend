@@ -1,6 +1,6 @@
 const readline = require("readline");
 const { sequelize } = require("../db");
-const { User } = require("../Model");
+const { User } = require("../models");
 
 const rl = readline.createInterface({
   input: process.stdin,

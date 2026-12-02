@@ -1,5 +1,5 @@
 const { sequelize } = require("../db");
-const { Crop, Order, Activity } = require("../Model");
+const { Crop, Order, Activity } = require("../models");
 
 // GET ALL ORDERS
 const getOrders = async (req, res) => {

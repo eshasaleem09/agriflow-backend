@@ -12,7 +12,7 @@ const {
   update,
   remove,
   getActivity,
-} = require("../Controllers/crudController");
+} = require("../controllers/crudController");
 
 const {
   getOrders,
@@ -20,12 +20,12 @@ const {
   createOrder,
   updateOrder,
   deleteOrder,
-} = require("../Controllers/ordersController");
+} = require("../controllers/ordersController");
 const {
   createMaintenance,
   updateMaintenance,
   deleteMaintenance,
-} = require("../Controllers/maintenanceController");
+} = require("../controllers/maintenanceController");
 
 router.use(protect);
 

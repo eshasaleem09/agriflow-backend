@@ -10,7 +10,7 @@ const {
   getAllUsers,
   updateUser,
   deleteUser,
-} = require("../Controllers/authController");
+} = require("../controllers/authController");
 
 const { protect, authorize } = require("../middleware/authMiddleware");
 

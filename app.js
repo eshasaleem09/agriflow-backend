@@ -8,7 +8,7 @@ const path = require("path");
 
 const { connectDB } = require("./db");
 
-require("./Model");
+require("./models");
 
 const app = express();
 
@@ -43,8 +43,8 @@ app.get("/", (req, res) => {
 });
 
 // Authentication routes
-app.use("/api/auth", require("./Routes/authRoutes"));
-app.use("/api", require("./Routes/crudRoutes"));
+app.use("/api/auth", require("./routes/authRoutes"));
+app.use("/api", require("./routes/crudRoutes"));
 
 // 404 handler
 app.use((req, res) => {

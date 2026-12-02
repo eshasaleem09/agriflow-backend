@@ -73,6 +73,21 @@ npm install
 
 ## Environment Variables
 
+Create a `.env` file in the backend root directory using `.env.example` as a reference.
+
+AgriFlow supports two PostgreSQL configurations.
+
+### Option 1: Hosted PostgreSQL
+
+```env
+PORT=5000
+DATABASE_URL=your_postgresql_connection_string
+JWT_SECRET=your_secure_secret_key
+FRONTEND_URL=http://localhost:5173
+```
+
+### Option 2: Local PostgreSQL
+
 ```env
 PORT=5000
 DB_NAME=your_database_name
@@ -80,11 +95,13 @@ DB_USER=your_postgres_username
 DB_PASSWORD=your_postgres_password
 DB_HOST=localhost
 DB_PORT=5432
-JWT_SECRET=your_secret_key
+JWT_SECRET=your_secure_secret_key
 FRONTEND_URL=http://localhost:5173
 ```
 
-Never share your actual `.env` file or commit it to GitHub.
+Use the configuration matching your database setup.
+
+**Security:** Never upload your actual `.env` file or expose database credentials and JWT secrets on GitHub.
 
 ## Database Setup
 

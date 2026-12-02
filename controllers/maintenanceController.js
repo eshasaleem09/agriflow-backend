@@ -6,7 +6,7 @@ const {
   Expense,
   Equipment,
   Activity,
-} = require("../Model");
+} = require("../models");
 
 // Validate maintenance data
 const validateMaintenance = (data) => {
